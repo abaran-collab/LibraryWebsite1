@@ -26,20 +26,28 @@ const CONFIG = {
        відповідної форми буде заблоковане.
     */
 
-   readerEntries: {
-  ticket: "entry.323986981",
-  name: "entry.402523174",
-  className: "entry.1728462655",
-  email: "entry.425728937"
-},
+ 
+const CONFIG = {
+    booksCSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQRRG0jlujWggsYKy-sdmvIUBvITExxAACjY7KHJo7FHCCSjKXbA2skhQOoq6dQK-GETtLXvV15xIKP/pub?gid=0&single=true&output=csv",
+
+    eventsCSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQRRG0jlujWggsYKy-sdmvIUBvITExxAACjY7KHJo7FHCCSjKXbA2skhQOoq6dQK-GETtLXvV15xIKP/pub?gid=6119733&single=true&output=csv",
+
+    readersForm: "https://docs.google.com/forms/d/e/1FAIpQLSfyZJ4Mo436HuOJ_UP4l3Dv6zuhzUdaxpkkwv5MuhczHpzNJQ/formResponse",
+
+    bookingsForm: "https://docs.google.com/forms/d/e/1FAIpQLSdMoaGyncdL3BLWHJzc7W2dMvEvAOIPkUv8vGI47DSPropL6g/formResponse",
+
+    readerEntries: {
+        ticket: "entry.323986981",
+        name: "entry.402523174",
+        className: "entry.1728462655",
+        email: "entry.425728937"
     },
 
     bookingEntries: {
-  bookId: "entry.1796869436",
-  bookName: "entry.941393635",
-  readerName: "entry.713000566",
-  ticket: "entry.1382220516"
-},
+        bookId: "entry.1796869436",
+        bookName: "entry.941393635",
+        readerName: "entry.713000566",
+        ticket: "entry.1382220516"
     }
 };
 
